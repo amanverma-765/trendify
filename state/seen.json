@@ -1,14 +1,19 @@
 {
   "BitterSecurity/Decepticon": "2026-12-10T08:10:58+00:00",
-  "PurpleDoubleD/locally-uncensored": "2026-12-10T08:10:58+00:00",
-  "XiaomingX/ai-money-maker-handbook": "2026-12-10T08:10:58+00:00",
-  "elastic/elasticsearch": "2026-12-10T08:10:58+00:00",
+  "MiniMax-AI/minimax-code": "2026-12-11T01:55:28+00:00",
+  "NousResearch/hermes-agent": "2026-12-11T01:55:19+00:00",
+  "PurpleDoubleD/locally-uncensored": "2026-12-11T01:55:28+00:00",
+  "XiaomingX/ai-money-maker-handbook": "2026-12-11T01:55:19+00:00",
+  "elastic/elasticsearch": "2026-12-11T01:55:28+00:00",
   "ethanplusai/sellbird": "2026-12-10T08:10:58+00:00",
-  "hindsightai/hindsight": "2026-12-10T08:10:58+00:00",
-  "langbot-app/LangBot": "2026-12-10T08:10:58+00:00",
-  "magnitudedev/magnitude": "2026-12-10T08:10:58+00:00",
-  "mksglu/context-mode": "2026-12-10T08:10:58+00:00",
+  "forcedotcom/sf-skills": "2026-12-11T01:55:10+00:00",
+  "hindsightai/hindsight": "2026-12-11T01:55:19+00:00",
+  "koala73/worldmonitor": "2026-12-11T01:55:26+00:00",
+  "langbot-app/LangBot": "2026-12-11T01:55:07+00:00",
+  "magnitudedev/magnitude": "2026-12-11T01:55:07+00:00",
+  "mksglu/context-mode": "2026-12-11T01:55:07+00:00",
   "rancher/rancher": "2026-12-10T08:10:58+00:00",
   "ruvnet/ruflo": "2026-12-10T08:10:58+00:00",
-  "unslothai/unsloth": "2026-12-10T08:10:58+00:00"
+  "unslothai/unsloth": "2026-12-10T08:10:58+00:00",
+  "zed-industries/gpui": "2026-12-11T01:55:22+00:00"
 }
